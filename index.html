@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hotel Complaint Management System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🏨 Hotel Complaint Management System</h1>
+    <form id="complaintForm">
+      <div class="input-group">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" required />
+      </div>
+      <div class="input-group">
+        <label for="room">Room Number:</label>
+        <input type="text" id="room" required />
+      </div>
+      <div class="input-group">
+        <label for="contact">Contact Number:</label>
+        <input type="tel" id="contact" required />
+      </div>
+
+      <div class="input-group">
+        <label for="category">Complaint Category:</label>
+        <select id="category" required>
+          <option value="">--Select Category--</option>
+          <option value="Room">Room</option>
+          <option value="Food">Food</option>
+          <option value="Housekeeping">Housekeeping</option>
+          <option value="Electricity">Electricity</option>
+          <option value="Appliances">Appliances</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+        <label for="subcategory">Subcategory:</label>
+        <select id="subcategory" required>
+          <option value="">--Select Subcategory--</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+        <label for="details">Complaint Details:</label>
+        <textarea id="details" rows="4" placeholder="Describe your issue..." required></textarea>
+      </div>
+
+      <button type="submit" class="btn">Submit Complaint</button>
+    </form>
+
+    <div class="output">
+      <h2>Submitted Complaints</h2>
+      <ul id="complaintList"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
